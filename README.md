@@ -1,7 +1,7 @@
 <a href="https://jasoncheung.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Jason Cheung: builds full-stack web apps, runs the servers behind them, IT support since 2014" src="assets/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/banner-dark.svg">
+    <img alt="Jason Cheung: builds full-stack web apps, runs the servers behind them, IT support since 2014" src="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -16,21 +16,21 @@ I build full-stack web apps and run the infrastructure behind them, for my own b
 
 ### Featured projects
 
-<a href="https://getsumfolio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sumfolio-dark.svg"><img alt="Sumfolio" src="assets/sumfolio-light.svg" width="49%"></picture></a>
-<a href="https://github.com/jasonc123456/syno-secdash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/secdash-dark.svg"><img alt="SecDash for Synology" src="assets/secdash-light.svg" width="49%"></picture></a>
-<a href="https://studypetplus.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/studypet-dark.svg"><img alt="StudyPet+" src="assets/studypet-light.svg" width="49%"></picture></a>
-<a href="https://github.com/jasonc123456/eCommerce-Inventory-Manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/inventory-dark.svg"><img alt="Inventory Manager" src="assets/inventory-light.svg" width="49%"></picture></a>
+<a href="https://getsumfolio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/sumfolio-dark.svg"><img alt="Sumfolio" src="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/sumfolio-light.svg" width="49%"></picture></a>
+<a href="https://github.com/jasonc123456/syno-secdash"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/secdash-dark.svg"><img alt="SecDash for Synology" src="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/secdash-light.svg" width="49%"></picture></a>
+<a href="https://studypetplus.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/studypet-dark.svg"><img alt="StudyPet+" src="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/studypet-light.svg" width="49%"></picture></a>
+<a href="https://github.com/jasonc123456/eCommerce-Inventory-Manager"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/inventory-dark.svg"><img alt="Inventory Manager" src="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/inventory-light.svg" width="49%"></picture></a>
 
 ### Tech stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Tech stack" src="assets/stack-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/stack-dark.svg">
+  <img alt="Tech stack" src="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/stack-light.svg" width="100%">
 </picture>
 
 ### Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img alt="Activity in the last year" src="assets/activity-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img alt="Languages by code size" src="assets/languages-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/activity-dark.svg"><img alt="Activity in the last year" src="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/activity-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/languages-dark.svg"><img alt="Languages by code size" src="https://raw.githubusercontent.com/jasonc123456/jasonc123456/main/assets/languages-light.svg" width="49%"></picture>
 
 <sub>Activity and languages refresh daily from GitHub Actions.</sub>
